@@ -19,10 +19,6 @@ An interactive Power BI dashboard to analyze healthcare business performance, re
 - DAX
 - Data Visualization
 
-## Dashboard Preview
-
-![Dashboard](Dashboard.png)
-
 ## Skills Demonstrated
 - Data Cleaning
 - Data Transformation
